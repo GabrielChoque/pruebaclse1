@@ -8,11 +8,11 @@ public class EjemploGit {
         int numero1 = scanner.nextInt();
 
         System.out.print("Ingresa el segundo número: ");
-        int numero2 = scanner.nextInt();
+        int numero = scanner.nextInt();
 
-        int suma = numero1 + numero2;
+        int suma = numero1 + numero;
 
-        System.out.println("La suma es: " + suma);
+        System.out.println("La suma es total es : " + suma);
 
         scanner.close();
     }
